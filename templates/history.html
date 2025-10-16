@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>History</title></head>
+<body>
+    <h1>My Past Results</h1>
+    <ul>
+    {% for r in results %}
+        <li>{{ r.date }} - {{ r.name }} ({{ r.category }})</li>
+    {% endfor %}
+    </ul>
+    <a href="/dashboard">Back</a>
+</body>
+</html>

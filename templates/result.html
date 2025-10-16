@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Result</title></head>
+<body>
+    <h1>Your Recommended Career: {{ career.name }}</h1>
+    <p>{{ career.description }}</p>
+    <h3>Learning Resources</h3>
+    <ul>
+    {% for r in resources %}
+        <li><a href="{{ r.url }}" target="_blank">{{ r.title }}</a> ({{ r.type }})</li>
+    {% endfor %}
+    </ul>
+    <a href="/dashboard">Back to Dashboard</a>
+</body>
+</html>

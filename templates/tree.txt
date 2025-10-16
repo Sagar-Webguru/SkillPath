@@ -1,0 +1,23 @@
+skillpath_finder/
+│
+├── app.py                # Flask main backend file
+├── init_db.py            # Creates and fills the database
+├── schema.sql            # Database structure
+├── skillpath.db          # SQLite database (created after running init_db.py)
+├── requirements.txt      # Python dependencies
+│
+├── static/               # CSS, JS, images (frontend static files)
+│   ├── css/
+│   │   └── styles.css    # Main styling
+│   ├── js/
+│   │   └── app.js        # Quiz frontend logic
+│   └── images/           # (optional) UI images/icons
+│
+├── templates/            # HTML pages (Flask will load from here)
+│   ├── login.html        # Login & signup page
+│   ├── dashboard.html    # Start quiz button, view history
+│   ├── quiz.html         # Quiz questions page
+│   ├── result.html       # Result page with career + resources
+│   └── history.html      # Past results page
+│
+└── README.md             # Project instructions
